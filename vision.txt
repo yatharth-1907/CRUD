@@ -1,0 +1,13 @@
+CRUD operation for an HR in which they can Add, update and delete the details,  this code will be configurable,  giving user the option to save code in mongodb and Posger, and they can get the full detials of details of a specific person. 
+
+this code will follow 
+DRY  (Donot Repeat Yourself) principle 
+production grade folders and file naming 
+see the Life span and rate limit of api using middleware. 
+factory design patten  
+has a proper Logger 
+and MCV structure 
+and Run all this on docker
+
+
+
